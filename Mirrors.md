@@ -56,7 +56,7 @@ Updated four times per day.
 
 #### Mirrors by [Astra ISP](https://astra.in.ua/)
 
-Updated once per 4 hours.
+Updated once per 4 hours. **Blocking connections from Russia**, see [#15197](https://github.com/termux/termux-packages/issues/15197).
 
 | Repository                                             | sources.list entry                                           |
 |:-------------------------------------------------------|:-------------------------------------------------------------|
